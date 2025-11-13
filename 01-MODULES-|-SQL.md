@@ -108,7 +108,7 @@ params: engine: str
 
 <br>
 
-_SqlEngineAcceptType_.**`define_types(json: dict, ident: str) -> dict:` &emsp; | &emsp; DESCRIPTION**
+_SqlEngineAcceptType_.**`define_types(json: dict, ident: str) -> dict:` &emsp; | &emsp; ՏՎՅԱԼՆԵՐԻ ՓՈԽԱԴՐԻՉ**
 
 params: json: dict, ident: str
 
